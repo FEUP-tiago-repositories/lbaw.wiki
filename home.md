@@ -15,11 +15,11 @@
 
 ## Team
 
-* Group member 1 name, email
+* Group member 1 Gustavo Lourenço up202306578@up.pt
 * Group member 2 name, email
 * Group member 3 name, email
 * Group member 4 name, email
 
 ---
 
-GROUPYYgg, DD/MM/20YY
+GROUP25122, 26-09-2025
