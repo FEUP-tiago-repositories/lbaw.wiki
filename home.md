@@ -4,10 +4,10 @@
 
 ## Project Components
 
-* [ER: Requirements Specification](/lbaw/components/-/wikis/er)
-* [EBD: Database Specification](/lbaw/components/-/wikis/ebd)
-* [EAP: Architecture Specification and Prototype](/lbaw/components/-/wikis/eap)
-* [PA: Product and Presentation](/lbaw/components/-/wikis/pa)
+* [ER: Requirements Specification](/lbaw/lbaw2526/lbaw25122/-/wikis/er)
+* [EBD: Database Specification](/lbaw/lbaw2526/lbaw25122/-/wikis/ebd)
+* [EAP: Architecture Specification and Prototype](/lbaw/lbaw2526/lbaw25122/-/wikis/eap)
+* [PA: Product and Presentation](/lbaw/lbaw2526/lbaw25122/-/wikis/pa)
 
 ## Artefacts Checklist
 
@@ -16,9 +16,9 @@
 ## Team
 
 * Group member 1 Gustavo Lourenço up202306578@up.pt
-* Group member 2 name, email
-* Group member 3 name, email
-* Group member 4 name, email
+* Group member 2 Tiago Oliveira, up202007448@up.pt
+* Group member 3 Tiago Yin, up202306438@up.pt
+* Group member 4 Francisco Gomes, up20306498@up.pt
 
 ---
 
