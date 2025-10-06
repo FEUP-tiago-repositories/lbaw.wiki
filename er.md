@@ -27,7 +27,7 @@ This artifact contains the specification of the actors and their user stories, s
 For _SportsHub_ website, the actors are represented in Figure 1 and described in Table 1.
 
 <div align="center">
-  <img src="./a2_diagram.png" alt="Actors Diagram" width="70%">
+  <img src="uploads/58fe3ea66c7ee5ebb5e602226daf109c/a2_diagram.png" alt="Actors Diagram" width="70%">
   <p align="center">Figure 1: SportsHub actors</p>
 </div>
 
@@ -206,7 +206,7 @@ The wireframes below show the template and localization of the important interac
 #### UIxx: Home Page
 
 <div align="center">
-  <img src="./wireframes/homepage_wireframe.png" alt="Home page wireframe" width="100%">
+  <img src="uploads/49892cf83f857f394bd0a3bb9951c92b/homepage_wireframe.png" alt="Home page wireframe" width="100%">
   <p align="center">Figure 3: Home page wireframe</p>
 </div>
 
@@ -227,9 +227,9 @@ The wireframes below show the template and localization of the important interac
 #### UIxx: Profiles Pages
 
 <div align="center">
-  <img src="./wireframes/customer_profile_wireframe.png" alt="Customer profile page wireframe" width="100%">
+  <img src="uploads/c1519cb76c57013bb4c5b1cfda927665/customer_profile_wireframe.png" alt="Customer profile page wireframe" width="100%">
   <p align="center">Figure 5: Customer profile page wireframe</p>
-  <img src="./wireframes/business_owner_profile_wireframe.png" alt="Business owner profile page wireframe" width="100%">
+  <img src="uploads/f77abfa591fe8baa5c585c023c4c2572/business_owner_profile_wireframe.png" alt="Business owner profile page wireframe" width="100%">
   <p align="center">Figure 6: Business owner profile page wireframe</p>
 </div>
 
@@ -245,11 +245,3 @@ GROUP25122, 27/09/2025
 * Group member 2 Tiago Oliveira, up202007448@up.pt
 * Group member 3 Tiago Yin, up202306438@up.pt
 * Group member 4 Francisco Gomes, up20306498@up.pt
-
-![activities_catalog_wireframe](uploads/faffc457046ddc5d852ceed2bbe03662/activities_catalog_wireframe.png)
-
-![business_owner_profile_wireframe](uploads/f77abfa591fe8baa5c585c023c4c2572/business_owner_profile_wireframe.png)
-
-![customer_profile_wireframe](uploads/c1519cb76c57013bb4c5b1cfda927665/customer_profile_wireframe.png)
-
-![homepage_wireframe](uploads/49892cf83f857f394bd0a3bb9951c92b/homepage_wireframe.png)![a2_diagram](uploads/58fe3ea66c7ee5ebb5e602226daf109c/a2_diagram.png)
