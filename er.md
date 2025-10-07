@@ -98,8 +98,9 @@ For the _SportsHub_ website, consider the user stories that are presented in the
 | US42       | Cancel my future reservation              | High     | unknown     | As a Customer, I want to be able to cancel a reservation I made, so that I can free up the space if I am unable to attend. |
 | US43       | See my reservations                       |          | unknown     | As a Customer, I want to be able to see my future or past reservations, so that I can remember and review past reservations and keep me updated or edit my future reservations. |
 | US44       | Review a sport space                      | Medium   | unknown     | As a Customer, I want to review a sport space I have attended, so that other users can make informed decisions about the quality of each space. |
-| US45       | Getting notifications of a reservation    | Low      | unknown     | As a Customer, I want to receive a notification when a reservation is confirmed, cancelled or is very soon so that I can always stay informed. |
-| US46       | Recommendations Algorithm                 | Low      | unknown     | As a Customer, I want to see spaces based on my preferences, so that I can have a more enjoyable and personalized experience. |
+| US45       | Favorite Space                            | Low      | Gustavo     | As a Customer, I want to be able to mark a Space as Favorite, so that I can easily find and book it again later.|
+| US46       | Getting notifications of a reservation    | Low      | unknown     | As a Customer, I want to receive a notification when a reservation is confirmed, cancelled or is very soon so that I can always stay informed. |
+| US47       | Recommendations Algorithm                 | Low      | unknown     | As a Customer, I want to see spaces based on my preferences, so that I can have a more enjoyable and personalized experience. |
 
 <div align="center">
   <p>Table 5: Customer user stories.</p>
