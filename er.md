@@ -70,8 +70,8 @@ For the _SportsHub_ website, consider the user stories that are presented in the
 | US22       | See Services informations | High     | Tiago Oliveira  | As a User, I want to see the service's information, so I can understand how the website works. |
 | US23       | Consult FAQ page          | High     | Tiago Oliveira  | As a User, I want to see the FAQ, so I can get answers to common questions. |
 | US24       | Consult Contacts page     | High     | Tiago Oliveira  | As a User, I want to see admin’s contacts, so I can come in touch with the website creators. |
-| US25       | Search Activities         | High     | Francisco Gomes | As a User, I want to search for activities, so that I can find those that spark my interest. |
-| US26       | Filter Activities         | High     | Francisco Gomes | As a User, I want to filter the results I get, so that I can more freely choose those that better suite me. |
+| US25       | Search Spaces         | High     | Francisco Gomes | As a User, I want to search for spaces, so that I can find those that spark my interest. |
+| US26       | Filter Spaces         | High     | Francisco Gomes | As a User, I want to filter the results I get, so that I can more freely choose those that better suite me. |
 | US27       | See sports’ spaces details | High  | Gustavo         | As a User, I want to see the details of the sports space I select, so that I can plan what to choose. |
 | US28       | Viewing profiles          | High     | Gustavo         | As a User, I want to be able to view other’s profiles, so that I can access relevant information. |
 
