@@ -118,7 +118,7 @@ For the _SportsHub_ website, consider the user stories that are presented in the
 | US55       | Seeing space's reservations in a calendar                | Medium   | Tiago Yin   | As a Business Owner, I want to see all reservations for my spaces in a calendar, so that I can easily track bookings and manage better schedules.                                   |
 | US56       | Respond to reviews                                       | Low      | Gustavo     | As a Business Owner, I want respond to reviews in my sports spaces, so that I can appreciate for positive comments and provide a response to negative reviews.                      |
 | US57       | Getting notified when a reservation is made              | Low      | Tiago Yin    | As a Business Owner, I want to be notified whenever a customer makes a reservation, so that I can manage my schedule effectively                                                    |
-| US58       | Discounts                                                | Low      | Frsncisco    | As a Business Owner, I want to create and manage discounts for my sports spaces, so that I can attract more customers                                                               |
+| US58       | Discounts                                                | Low      | Francisco    | As a Business Owner, I want to create and manage discounts for my sports spaces, so that I can attract more customers                                                               |
 
 <div align="center">
   <p>Table 6: Business Owner user stories.</p>
