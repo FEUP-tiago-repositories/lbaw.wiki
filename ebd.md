@@ -1006,8 +1006,8 @@ INSERT INTO "user" (user_name, email, phone_no, is_deleted, is_banned, password,
 ('Lucy Schroeder', 'quisque.tincidunt@hotmail.couk', '979822651', TRUE, FALSE, 'URS83TKB1JK', '1990-12-28', 'https://activehub/uploads/profile.png'),
 ('Seth David', 'mauris.magna@protonmail.ca', '963088105', TRUE, FALSE, 'RBP99EEH9HY', '1971-09-09', 'https://activehub/uploads/picture.png'),
 ('Felicia Hubbard', 'et.magnis@outlook.edu', '903518505', FALSE, FALSE, 'YNY29HYN4EF', '1953-08-31', 'https://activehub/uploads/profile.png'),
+
 ```
----
 
 ## Usage of Generative AI Tools
 
