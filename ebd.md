@@ -1017,7 +1017,7 @@ In this delivery, we have used Copilot, ChatGPT and Perplexity with Claude to he
 
 Changes made to the first submission:
 
-(nothing)
+ (nothing)
 
 ### GROUP25122, 06/11/2025
 
