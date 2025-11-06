@@ -260,6 +260,8 @@ The Relational Schema includes each relation schema, attributes, domains, primar
 
 In general, all the relations respect the Boyce-Codd Normal Form, after applying the conversion rules from conceptual to relational model. Since all the non-trivial functional dependencies of each relation have a super-key on the left side.
 
+> The SQL code ( CREATE and POPULATE statements) is included as an annex to the EBD component and in group's repository.
+
 ---
 
 ## A6: Indexes, triggers, transactions and database population
