@@ -738,7 +738,7 @@ COMMIT;
 
 In this section we provide a comprehensive script for database creation (from the file schema.sql) and another script featuring INSERT statements to populate the database with initial data (from the file populate.sql).
 
-The mentioned files can be checked here: [schema.sql](uploads/sql/schema.sql) and [populate.sql](uploads/sql/populate.sql)
+The mentioned files can be checked here: [schema.sql](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/wikis/uploads/sql/schema.sql) and [populate.sql](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/wikis/uploads/sql/populate.sql)
 
 ### A.1. Database schema
 
