@@ -54,9 +54,9 @@ For the _SportsHub_ website, consider the user stories that are presented in the
 
 | Identifier  | Name             | Priority | Responsible | Description                                                                                                      |
 | ------------| -----------------| -------- | ----------- | ---------------------------------------------------------------------------------------------------------------- |
-| US100       | Sign-in          | High     | Gustavo     | As a Visitor, I want to be able to authenticate into the system, so that I can access my profile and my bookings |
-| US101       | Sign-up          | High     | Gustavo     | As a Visitor, I want to be able to create an account in the system, so that I can access its main features       |
-| US102       | Recover Password | Medium   | Gustavo     | As a Visitor, I want to be able to recover my password, so that I can recover it in case I forget.               |
+| US100       | Sign-in          | Prototype     | Francisco     | As a Visitor, I want to be able to authenticate into the system, so that I can access my profile and my bookings |
+| US101       | Sign-up          | Prototype     | Francisco     | As a Visitor, I want to be able to create an account in the system, so that I can access its main features       |
+| US102       | Recover Password | Product   | Francisco     | As a Visitor, I want to be able to recover my password, so that I can recover it in case I forget.               |
 
 <div align="center">
   <p>Table 2: Visitor user stories.</p>
@@ -66,19 +66,19 @@ For the _SportsHub_ website, consider the user stories that are presented in the
 
 | Identifier | Name                            | Priority | Responsible    | Description                                                                                                                    |
 | -----------| ------------------------------- | -------- | ---------------| ------------------------------------------------------------------------------------------------------------------------------ |
-| US200      | See Home page                   | High     | Tiago Oliveira | As a User, I want to access the home page, so that I can have access to main features and a brief presentation of the website. |
-| US201      | See About page                  | High     | Tiago Oliveira | As a User, I want to see the about page, so that I can see a description about the main information of the website.            |
-| US202      | See Services informations       | High     | Tiago Oliveira | As a User, I want to see the service's information, so I can understand how the website works.                                 |
-| US203      | Consult FAQ page                | High     | Tiago Oliveira | As a User, I want to see the FAQ, so I can get answers to common questions.                                                    |
-| US204      | Consult Contacts page           | High     | Tiago Oliveira | As a User, I want to see admin’s contacts, so I can come in touch with the website creators.                                   |
-| US205      | See sports spaces details       | High     | Gustavo        | As a User, I want to see the details of the sports space I select, so that I can plan what to choose.                          |
-| US206      | Full-text Search                | High     | Francisco      | As a user, I want to perform full-text searches, so that I can find relevant sports, spaces or businesses based on partial matches or broader search terms. |
-| US207      | Exact Match Search              | High     | Francisco      | As a user, I want to be able to perform an exact match search, so that I can quickly find specific sports, spaces or businesses based on precise keywords. |
-| US208      | Search Filters                  | Medium   | Francisco      | As a user, I want to apply filters (e.g., date range, sport type, location, business) to my search results, so that I can more freely choose those that better suite me.|
-| US209      | Search over multiple attributes | Medium   | Francisco      | As a user, I want to search across multiple attributes(e.g., sport type, location, business), so that I can find relevant results based on various criteria. |
-| US210      | Placeholders in Form Inputs     | Medium   | Tiago Oliveira | As a user, I want to see placeholders in form input fields, so that I can easily understand what information is expected in each field before I start typing. |
-| US211      | Contextual Error Messages       | Medium   | Tiago Oliveira | As a user, I want to receive contextual error messages when I enter invalid information in form fields, so that I can quickly understand what went wrong and how to fix it.|
-| US212      | Contextual Help                 | Medium   | Tiago Oliveira | As a user, I want to access contextual help for various features in the system, so that I can better understand how to use the platform and its functionalities. |
+| US200      | See Home page                   | Prototype     | Tiago Yin | As a User, I want to access the home page, so that I can have access to main features and a brief presentation of the website. |
+| US201      | See About page                  | Product     | Tiago Oliveira | As a User, I want to see the about page, so that I can see a description about the main information of the website.            |
+| US202      | See Services informations       | Product     | Tiago Oliveira | As a User, I want to see the service's information, so I can understand how the website works.                                 |
+| US203      | Consult FAQ page                | Product     | Tiago Oliveira | As a User, I want to see the FAQ, so I can get answers to common questions.                                                    |
+| US204      | Consult Contacts page           | Product     | Tiago Oliveira | As a User, I want to see admin’s contacts, so I can come in touch with the website creators.                                   |
+| US205      | See sports spaces details       | Prototype     | Gustavo        | As a User, I want to see the details of the sports space I select, so that I can plan what to choose.                          |
+| US206      | Full-text Search                | Prototype     | Tiago Yin      | As a user, I want to perform full-text searches, so that I can find relevant sports, spaces or businesses based on partial matches or broader search terms. |
+| US207      | Exact Match Search              | Prototype     | Tiago Yin            | As a user, I want to be able to perform an exact match search, so that I can quickly find specific sports, spaces or businesses based on precise keywords. |
+| US208      | Search Filters                  | Product   | Tiago Yin    | As a user, I want to apply filters (e.g., date range, sport type, location, business) to my search results, so that I can more freely choose those that better suite me.|
+| US209      | Search over multiple attributes | Product   | Tiago Yin      | As a user, I want to search across multiple attributes(e.g., sport type, location, business), so that I can find relevant results based on various criteria. |
+| US210      | Placeholders in Form Inputs     | Product   | Tiago Yin | As a user, I want to see placeholders in form input fields, so that I can easily understand what information is expected in each field before I start typing. |
+| US211      | Contextual Error Messages       | Product   | Tiago Yin | As a user, I want to receive contextual error messages when I enter invalid information in form fields, so that I can quickly understand what went wrong and how to fix it.|
+| US212      | Contextual Help                 | Product   | Tiago Yin | As a user, I want to access contextual help for various features in the system, so that I can better understand how to use the platform and its functionalities. |
 
 <div align="center">
   <p>Table 3: User user stories.</p>
@@ -88,10 +88,12 @@ For the _SportsHub_ website, consider the user stories that are presented in the
 
 | Identifier  | Name                 | Priority | Responsible | Description                                                                                                                            |
 | ------------| ---------------------| -------- | ------------| -------------------------------------------------------------------------------------------------------------------------------------- |
-| US300       | View my profile      | High     | Francisco   | As an Authenticated User, I want to be able to view my own profile, so that I can always check my own information.                     |
-| US301       | Editing my profile   | High     | Francisco   | As an Authenticated User, I want to be able to edit my own profile, so that I can update my information and change my profile picture. |
-| US302       | Delete my profile    | Medium   | Francisco   | As an Authenticated User, I want to be able to delete my own profile, so that I can delete my account if I no longer wish to use it.   |
-| US303       | Manage notifications | Medium   | Tiago Yin   | As an Authenticated User, I want to be able to see my own notifications, so I can read all, clean or mark as read.                     |
+| US300       | View my profile      | Prototype     | Francisco   | As an Authenticated User, I want to be able to view my own profile, so that I can always check my own information.                     |
+| US301       | Editing my profile   | Prototype     | Francisco   | As an Authenticated User, I want to be able to edit my own profile, so that I can update my information. |
+| US302       | Delete my profile    | Product   | Francisco   | As an Authenticated User, I want to be able to delete my own profile, so that I can delete my account if I no longer wish to use it.   |
+| US303       | Manage notifications | Product   | Gustavo   | As an Authenticated User, I want to be able to see my own notifications, so I can read all, clean or mark as read.|
+| US304       | Update profile picture   | Product     | Francisco   | As an Authenticated User, I want to be able to change my profile picture, so that I can keep my profile updated|
+
 
 <div align="center">
   <p>Table 4: Authenticated user user stories.</p>
@@ -101,14 +103,14 @@ For the _SportsHub_ website, consider the user stories that are presented in the
 
 | Identifier  | Name                                   | Priority | Responsible | Description                                                                                                                                                                     |
 | ------------|--------------------------------------- | -------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| US400       | Book a sport space                     | High     | Tiago Oliveira | As a Customer, I want to be able to book a sport space, so that I can ensure a slot in that space.                                                                              |
-| US401       | Edit my future reservation             | High     | Tiago Oliveira | As a Customer, I want to be able to edit my future reservations, so that I can keep my reservations up-to-date.                                                                 |
-| US402       | Cancel my future reservation           | High     | Tiago Oliveira | As a Customer, I want to be able to cancel a reservation I made, so that I can free up the space if I am unable to attend.                                                      |
-| US403       | See my reservations                    | High     | Tiago Oliveira | As a Customer, I want to be able to see my future or past reservations, so that I can remember and review past reservations and keep me updated or edit my future reservations. |
-| US404       | Review a sport space                   | High     | Tiago Yin   | As a Customer, I want to review a sport space I have attended, so that other users can make informed decisions about the quality of each space.                                 |
-| US405       | Getting notifications of a reservation | Low      | Tiago Yin   | As a Customer, I want to receive a notification when a reservation is confirmed, cancelled or is very soon so that I can always stay informed.                                  |
-| US406       | Recommendations Algorithm              | Low      | Francisco   | As a Customer, I want to see spaces based on my preferences, so that I can have a more enjoyable and personalized experience.                                                   |
-| US407       | Favorites                              | Low      | Francisco   | As a Customer, I want to choose my favorite spaces and see them on my profile, so that I can remember which spaces I enjoyed the most and want to return to.                    |  
+| US400       | Book a sport space                     | Prototype     | Tiago Oliveira | As a Customer, I want to be able to book a sport space, so that I can ensure a slot in that space.                                                                              |
+| US401       | Edit my future reservation             | Prototype     | Tiago Oliveira | As a Customer, I want to be able to edit my future reservations, so that I can keep my reservations up-to-date.                                                                 |
+| US402       | Cancel my future reservation           | Prototype     | Tiago Oliveira | As a Customer, I want to be able to cancel a reservation I made, so that I can free up the space if I am unable to attend.                                                      |
+| US403       | See my reservations                    | Prototype     | Tiago Oliveira | As a Customer, I want to be able to see my future or past reservations, so that I can remember and review past reservations and keep me updated or edit my future reservations. |
+| US404       | Review a sport space                   | Product     | Gustavo   | As a Customer, I want to review a sport space I have attended, so that other users can make informed decisions about the quality of each space.                                 |
+| US405       | Getting notifications of a reservation | Product      | Tiago Yin   | As a Customer, I want to receive a notification when a reservation is confirmed, cancelled or is very soon so that I can always stay informed.                                  |
+| US406       | Recommendations Algorithm              | Innovation      | Francisco   | As a Customer, I want to see spaces based on my preferences, so that I can have a more enjoyable and personalized experience.                                                   |
+| US407       | Favorites                              | Innovation      | Francisco   | As a Customer, I want to choose my favorite spaces and see them on my profile, so that I can remember which spaces I enjoyed the most and want to return to.                    |  
 
 <div align="center">
   <p>Table 5: Customer user stories.</p>
@@ -118,15 +120,15 @@ For the _SportsHub_ website, consider the user stories that are presented in the
 
 | Identifier  | Name                                                     | Priority | Responsible | Description                                                                                                                                                                         |
 | ------------|--------------------------------------------------------- | -------- | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| US500       | Creating new sports spaces                               | High     | Gustavo     | As a Business Owner, I want to be able to create new sports spaces, so that my clients can interact with my sports space.                                                           |
-| US501       | Editing sports spaces details                            | High     | Gustavo     | As a Business Owner, I want to be able to edit the details of my spaces, so that customers always have accurate and detailed information to help them decide and book.              |
-| US502       | Delete or hide sports spaces                             | High     | Gustavo     | As a Business Owner, I want to delete or hide sports spaces, so that customers cannot see or try to book spaces that are no longer available.                                       |
-| US503       | Setting sports spaces schedules and capacity             | High     | Gustavo     | As a Business Owner, I want to set schedules and capacities for my sports spaces, so that my customers know when each spaces are available.                                         |
-| US504       | Accepting, declining, modifing or canceling reservations | High     | Tiago Yin   | As a Business Owner, I want to be able to accept, decline, modify or cancel customer reservations, so that I can manage my availability efficiently and avoid scheduling conflicts. |
-| US505       | Seeing space's reservations in a calendar                | Medium   | Tiago Yin   | As a Business Owner, I want to see all reservations for my spaces in a calendar, so that I can easily track bookings and manage better schedules.                                   |
-| US506       | Respond to reviews                                       | Low      | Gustavo     | As a Business Owner, I want respond to reviews in my sports spaces, so that I can appreciate for positive comments and provide a response to negative reviews.                      |
-| US507       | Getting notified when a reservation is made              | Low      | Tiago Yin   | As a Business Owner, I want to be notified whenever a customer makes a reservation, so that I can manage my schedule effectively                                                    |
-| US508       | Discounts                                                | Low      | Francisco   | As a Business Owner, I want to create and manage discounts for my sports spaces, so that I can attract more customers                                                               |
+| US500       | Creating new sports spaces                               | Prototype     | Gustavo     | As a Business Owner, I want to be able to create new sports spaces, so that my clients can interact with my sports space.                                                           |
+| US501       | Editing sports spaces details                            | Prototype     | Gustavo     | As a Business Owner, I want to be able to edit the details of my spaces, so that customers always have accurate and detailed information to help them decide and book.              |
+| US502       | Delete or hide sports spaces                             | Prototype     | Gustavo     | As a Business Owner, I want to delete or hide sports spaces, so that customers cannot see or try to book spaces that are no longer available.                                       |
+| US503       | Setting sports spaces schedules and capacity             | Product     | Gustavo     | As a Business Owner, I want to set schedules and capacities for my sports spaces, so that my customers know when each spaces are available.                                         |
+| US504       | Accepting, declining, modifing or canceling reservations | Product     | Tiago Oliveira   | As a Business Owner, I want to be able to accept, decline, modify or cancel customer reservations, so that I can manage my availability efficiently and avoid scheduling conflicts. |
+| US505       | Seeing space's reservations in a calendar                | Product   | Tiago Oliveira   | As a Business Owner, I want to see all reservations for my spaces in a calendar, so that I can easily track bookings and manage better schedules.                                   |
+| US506       | Respond to reviews                                       | Product      | Gustavo     | As a Business Owner, I want respond to reviews in my sports spaces, so that I can appreciate for positive comments and provide a response to negative reviews.                      |
+| US507       | Getting notified when a reservation is made              | Product      | Tiago Yin   | As a Business Owner, I want to be notified whenever a customer makes a reservation, so that I can manage my schedule effectively                                                    |
+| US508       | Discounts                                                | Innovation      | Tiago Yin   | As a Business Owner, I want to create and manage discounts for my sports spaces, so that I can attract more customers                                                               |
 
 <div align="center">
   <p>Table 6: Business Owner user stories.</p>
@@ -136,9 +138,10 @@ For the _SportsHub_ website, consider the user stories that are presented in the
 
 | Identifier  | Name                           | Priority | Responsible | Description                                                                                                                                                                                           |
 | ------------|------------------------------- | -------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| US600       | Manage users accounts          | High     | Francisco   | As an Admin, I want to manage user accounts, so that I can maintain control over access and ensure security by searching, viewing, creating, deleting, blocking/unblocking and editing user accounts. |
-| US601       | Manage sports spaces           | High     | Francisco   | As an Admin, I want to delete inappropriate sports spaces, so that the platform remains safe and trustworthy for all users.                                                                           |
-| US602       | Deleting inappropriate reviews | High     | Tiago Yin   | As an Admin, I want to delete inappropriate comments, so that the platform remains respectful and welcoming for all users.                                                                            |
+| US600 | Support Administrator Accounts          | Product | Tiago Oliveira   | As an Admin, I want to be able to access main admin functionalities, so that I can manage the entire system and keep control over the site.  |
+| US601       | Manage users accounts          | Prototype     | Tiago Yin   | As an Admin, I want to manage user accounts, so that I can maintain control over access and ensure security by searching, viewing, creating, deleting, blocking/unblocking and editing user accounts. |
+| US602| Manage sports spaces           | Product     | Francisco   | As an Admin, I want to delete inappropriate sports spaces, so that the platform remains safe and trustworthy for all users.                                                                           |
+| US603       | Deleting inappropriate reviews | Product     | Francisco   | As an Admin, I want to delete inappropriate comments, so that the platform remains respectful and welcoming for all users.                                                                            |
 
 <div align="center">
   <p>Table 7: Admin user stories.</p>
@@ -175,7 +178,7 @@ This section contains business rules, technical requirements and other restricti
 | Identifier  | Name                   | Description                                                                                                                                                                                               |
 | ----------- | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | TR10        | Availability           | The system must be available 99% of the time in each 7 days cycle.                                                                                                                                        |
-| <b>TR11</b> | <b> Compatibility </b> | <b> The application must be compatible in different types of systems, such as computers, tablets and smartphones </b>                                                                                     |
+| <b>TR11</b> | <b> Responsivity </b> | <b> The application must be compatible in different types of systems, such as computers, tablets and smartphones </b>                                                                                     |
 | TR12        | Development Tools      | The system must be developed using HTML5, CSS, PHP and JavaScript, as well as compatible frameworks                                                                                                       |
 | <b>TR13</b> | <b>Usability</b>       | <b>The system must be easy and intuitive to use, as it is designed to be used by every age group without technical experience</b>                                                                         |
 | <b>TR14</b> | <b>Security</b>        | <b>The system shall protect information from unauthorized access through the use of an authentication system. It should keep all sensitive information such as location and payment details encrypted</b> |
@@ -258,6 +261,7 @@ Changes made to the first submission:
 1. Change user story identifiers to 3 digits. Add new user stories (US102, US207, US209, US210, US211, US212, US301, US302 and US303) and minimal changes to others (US100, US206, US208, US300 and US600). (12/10/2025, by Tiago Oliveira)
 2. Add new business rules (BR18 to BR22). (23/10/2025, by Tiago Oliveira)
 3. Fix BR16 (especify restriction with favorited spaces). (03/11/2025, by Tiago Oliveira)
+4. Changed some US's priorities and distribution. And created US's 304 and 600 (New). (21/11/2025  by Gustavo Lourenço)
 
 ### GROUP25122, 08/10/2025
 
