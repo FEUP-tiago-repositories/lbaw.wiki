@@ -83,26 +83,6 @@ openapi: 3.0.0
 
 > Identify the web resources that were implemented in the prototype.
 
-> Module M01: Module Name
-
-| Web Resource Reference | URL |
-|------------------------|-----|
-| R01: Web resource name | URL to access the web resource |
-
-...
-
-> Module M02: Module Name
-
-...
-
-#### 1.2. Implemented Web Resources
-
-> Identify the web resources that were implemented in the prototype.
-
-#### 1.2. Implemented Web Resources
-
-> Identify the web resources that were implemented in the prototype.
-
 ##### Module M01: Home & Static Pages
 
 | Web Resource Reference | URL |
