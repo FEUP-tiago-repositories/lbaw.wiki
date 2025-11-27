@@ -1,4 +1,3 @@
-````markdown
 # EAP: Architecture Specification and Prototype
 
 > Project vision.
@@ -132,4 +131,3 @@ Changes made to the first submission:
 - Group member 2 Tiago Oliveira, up202007448@up.pt
 - Group member 3 Tiago Yin, up202306438@up.pt
 - Group member 4 Francisco Gomes, up20306498@up.pt
-````
