@@ -30,7 +30,7 @@
 
 > OpenAPI specification in YAML format to describe the vertical prototype's web resources.
 
-> Link to the `a7_openapi.yaml` file in the group's repository.
+> Link to the `a7_openapi.yaml` file in the group's repository. https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/develop/a7_openapi.yaml
 
 ```yaml
 openapi: 3.0.0
