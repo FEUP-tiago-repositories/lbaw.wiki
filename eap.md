@@ -95,6 +95,69 @@ openapi: 3.0.0
 
 ...
 
+#### 1.2. Implemented Web Resources
+
+> Identify the web resources that were implemented in the prototype.
+
+#### 1.2. Implemented Web Resources
+
+> Identify the web resources that were implemented in the prototype.
+
+##### Module M01: Home & Static Pages
+
+| Web Resource Reference | URL |
+|------------------------|-----|
+| R101: Home Page | GET / |
+
+##### Module M02: Authentication
+
+| Web Resource Reference | URL |
+|------------------------|-----|
+| R201: Login Form | GET /sign-in |
+| R202: Login Action | POST /sign-in |
+| R203: Register Form | GET /sign-up |
+| R204: Register Action | POST /sign-up |
+
+##### Module M02: User Profiles
+
+| Web Resource Reference | URL |
+|------------------------|-----|
+| R205: View User Profile | GET /users/{id} |
+| R206: Edit User Profile Form | GET /users/{id}/edit |
+| R206: Update User Profile Action | PATCH /users/{id} |
+
+##### Module M03: Spaces
+
+| Web Resource Reference | URL |
+|------------------------|-----|
+| R301: Create Space Form | GET /spaces/create |
+| R302: Create Space Action | POST /spaces |
+| R303: List Spaces | GET /spaces |
+| R303: Search Spaces | GET /spaces/search |
+| R304: View Space Details | GET /spaces/{space} |
+| R305: Edit Space Form | GET /spaces/{space}/edit |
+| R305: Update Space Action | PATCH /spaces/{space} |
+| R306: Delete Space Action | DELETE /spaces/{space} |
+
+##### Module M04: Bookings
+
+| Web Resource Reference | URL |
+|------------------------|-----|
+| R405: View User Reservations | GET /users/{user_id}/my_reservations |
+| R405: Edit Booking Form | GET /bookings/{booking}/edit |
+
+##### Module M05: Admin Routes
+
+| Web Resource Reference | URL |
+|------------------------|-----|
+| R502: List All Users | GET /admin/users |
+| R503: View User Details | GET /admin/users/{id} |
+| R504: Edit User Form | GET /admin/users/{id}/edit |
+| R504: Update User Action | PATCH /admin/users/{id} |
+| R505: Delete User Action | DELETE /admin/users/{id} |
+| R508: Ban User Action | POST /admin/users/{id}/ban |
+| R509: Unban User Action | POST /admin/users/{id}/unban |
+
 ### 2. Prototype
 
 > Command to start the Docker image from the group's Container Registry. User credentials necessary to test all features. Link to the source code in the group's Git repository.
