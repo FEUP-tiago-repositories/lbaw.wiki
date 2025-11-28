@@ -1635,8 +1635,13 @@ paths:
 | R509: Unban User Action | POST /admin/users/{id}/unban |
 
 ### 2. Prototype
+The prototype Docker image is available at GitLab's Container Registry and can be run with:
 
-> Command to start the Docker image from the group's Container Registry. User credentials necessary to test all features. Link to the source code in the group's Git repository.
+docker run --rm -d --name lbaw25122 -p 8001:80 \
+
+gitlab.up.pt:5050/lbaw/lbaw25122 
+
+The application will be available at http://localhost:8001
 
 ---
 
@@ -1654,6 +1659,7 @@ Email: dolor.nulla@protonmail.couk
 
 Password: PDF81OMZ4CZ
 
+The submitted version of the code is available at https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122
 
 ## Revision history
 
