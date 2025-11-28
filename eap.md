@@ -1,10 +1,10 @@
 # EAP: Architecture Specification and Prototype
 
-> Project vision.
+The SportsHub system is being developed as a web-based platform that connects people who want flexible sports options with sports facilities and service providers. It bridges the gap between users who want flexibility and businesses that want to optimize their underused spaces or promote their services in a wider market.
 
 ## A7: Web Resources Specification
 
-> Brief presentation of the artifact's goals.
+This document aims to describe the architecture of our web application, detailing the available resources, their respective purposes, the supported CRUD operations, and the structure of responses, all conforming to the OpenAPI specification.
 
 ### 1. Overview
 
