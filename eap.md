@@ -1546,15 +1546,12 @@ paths:
 
 #### 1.1. Implemented User Stories
 
+
 | User Story | Name | Priority | Description | Assigned To | State |
 |------------|------|----------|-------------|--------------|--------|
 | US100 | Sign-in | Prototype | As a Visitor, I want to authenticate into the system to access my profile and bookings | Francisco | 100% |
 | US101 | Sign-up | Prototype | As a Visitor, I want to create an account so I can access the system's features | Francisco | 100% |
 | US200 | See Home Page | Prototype | As a User, I want to access the home page to view main features and a brief presentation | Tiago Yin | 100% |
-| US201 | See About page | Prototype | As a User, I want to see the about page to understand the website |  | 100% |
-| US202 | See Services information | Prototype | As a User, I want to see service information to understand how the website works |  | 100% |
-| US203 | Consult FAQ page | Prototype | As a User, I want to access FAQs for common questions |  | 100% |
-| US204 | Consult Contacts page | Prototype | As a User, I want to see admin contacts to reach the website creators |  | 100% |
 | US205 | See sports spaces details | Prototype | As a User, I want to see sports space details so I can plan what to choose | Gustavo | 100% |
 | US206 | Full-text Search | Prototype | As a user, I want to perform full-text searches for broad or partial matches | Tiago Yin | 100% |
 | US207 | Exact Match Search | Prototype | As a user, I want exact keyword-based searches to find specific entities | Tiago Yin | 100% |
@@ -1564,17 +1561,10 @@ paths:
 | US401 | Edit reservation | Prototype | As a Customer, I want to modify future reservations | Tiago O. | 100% |
 | US402 | Cancel reservation | Prototype | As a Customer, I want to cancel my reservations if I can't attend | Tiago O. | 100% |
 | US403 | See Reservations | Prototype | As a Customer, I want to see past and future reservations | Tiago O. | 100% |
-| US404 | Review a sport space | Prototype | As a Customer, I want to review a space I attended |  | 100% |
 | US500 | Creating new spaces | Prototype | As a Business Owner, I want to create new sports spaces | Gustavo | 100% |
 | US501 | Editing spaces details | Prototype | As a Business Owner, I want to edit space details | Gustavo | 100% |
 | US502 | Delete or hide spaces | Prototype | As a Business Owner, I want to delete or hide unavailable spaces | Gustavo | 100% |
-| US503 | Setting spaces schedules and capacity | Prototype | As a Business Owner, I want to set schedules and capacities |  | 100% |
-| US504 | Manage reservations | Prototype | As a Business Owner, I want to accept, decline, modify, or cancel reservations |  | 100% |
 | US600 | Manage users accounts | Prototype | As an Admin, I want to manage user accounts | Tiago Yin | 100% |
-| US601 | Manage sports spaces | Prototype | As an Admin, I want to delete inappropriate spaces |  | 100% |
-| US602 | Deleting inappropriate reviews | Prototype | As an Admin, I want to delete inappropriate comments |  | 100% |
-
-
 
 #### 1.2. Implemented Web Resources
 
@@ -1637,11 +1627,9 @@ paths:
 ### 2. Prototype
 The prototype Docker image is available at GitLab's Container Registry and can be run with:
 
-```
 docker run --rm -d --name lbaw25122 -p 8001:80 \
 
 gitlab.up.pt:5050/lbaw/lbaw25122 
-```
 
 The application will be available at http://localhost:8001
 
