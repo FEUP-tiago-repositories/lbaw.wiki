@@ -28,7 +28,9 @@ This document aims to describe the architecture of our web application, detailin
 
 ### 3. OpenAPI Specification
 
-https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/develop/a7_openapi.yaml
+OpenAPI specification in YAML format to describe the vertical prototype's web resources.
+
+Link to the a7_openapi.yaml file in the group's repository: https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/develop/a7_openapi.yaml
 
 ```yaml
 openapi: 3.0.0
@@ -1652,7 +1654,6 @@ Email: dolor.nulla@protonmail.couk
 
 Password: PDF81OMZ4CZ
 
-The submitted version of the code is available at https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122
 
 ## Revision history
 
