@@ -1637,9 +1637,11 @@ paths:
 ### 2. Prototype
 The prototype Docker image is available at GitLab's Container Registry and can be run with:
 
+```
 docker run --rm -d --name lbaw25122 -p 8001:80 \
 
 gitlab.up.pt:5050/lbaw/lbaw25122 
+```
 
 The application will be available at http://localhost:8001
 
