@@ -42,13 +42,10 @@ openapi: 3.0.0
 
 ## A8: Vertical prototype
 
-> Brief presentation of the artifact goals.
-
 ### 1. Implemented Features
 
 #### 1.1. Implemented User Stories
 
-> Identify the user stories that were implemented in the prototype.
 
 | User Story | Name | Priority | Description |
 |------------|------|----------|-------------|
@@ -81,7 +78,6 @@ openapi: 3.0.0
 
 #### 1.2. Implemented Web Resources
 
-> Identify the web resources that were implemented in the prototype.
 
 ##### Module M01: Home & Static Pages
 
