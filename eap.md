@@ -1655,10 +1655,7 @@ The submitted version of the code is available at https://gitlab.up.pt/lbaw/lbaw
 
 Changes made to the first submission:
 
-1. Item 1
-2. ..
-
----
+(Nothing at this moment)
 
 ### GROUP25122, 27/11/2025
 
