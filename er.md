@@ -262,7 +262,7 @@ Changes made to the first submission:
 2. Add new business rules (BR18 to BR22). (23/10/2025, by Tiago Oliveira)
 3. Fix BR16 (especify restriction with favorited spaces). (03/11/2025, by Tiago Oliveira)
 4. Changed some US's priorities and distribution. And created US's 304 and 600 (New). (21/11/2025  by Gustavo Lourenço)
-5. Change US303 from Gustavo to Tiago Yin. (12/12/2025 by Tiago Oliveira)
+5. Change US303 from Gustavo to Tiago Yin and 407 from Francisco to Gustavo. (12/12/2025 by Tiago Oliveira)
 
 ### GROUP25122, 08/10/2025
 
