@@ -110,7 +110,7 @@ For the _SportsHub_ website, consider the user stories that are presented in the
 | US404       | Review a sport space                   | Product     | Gustavo   | As a Customer, I want to review a sport space I have attended, so that other users can make informed decisions about the quality of each space.                                 |
 | US405       | Getting notifications of a reservation | Product      | Tiago Yin   | As a Customer, I want to receive a notification when a reservation is confirmed, cancelled or is very soon so that I can always stay informed.                                  |
 | US406       | Recommendations Algorithm              | Innovation      | Francisco   | As a Customer, I want to see spaces based on my preferences, so that I can have a more enjoyable and personalized experience.                                                   |
-| US407       | Favorites                              | Innovation      | Francisco   | As a Customer, I want to choose my favorite spaces and see them on my profile, so that I can remember which spaces I enjoyed the most and want to return to.                    |  
+| US407       | Favorites                              | Innovation      | Gustavo | As a Customer, I want to choose my favorite spaces and see them on my profile, so that I can remember which spaces I enjoyed the most and want to return to.                    |  
 
 <div align="center">
   <p>Table 5: Customer user stories.</p>
