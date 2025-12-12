@@ -91,7 +91,7 @@ For the _SportsHub_ website, consider the user stories that are presented in the
 | US300       | View my profile      | Prototype     | Francisco   | As an Authenticated User, I want to be able to view my own profile, so that I can always check my own information.                     |
 | US301       | Editing my profile   | Prototype     | Francisco   | As an Authenticated User, I want to be able to edit my own profile, so that I can update my information. |
 | US302       | Delete my profile    | Product   | Francisco   | As an Authenticated User, I want to be able to delete my own profile, so that I can delete my account if I no longer wish to use it.   |
-| US303       | Manage notifications | Product   | Gustavo   | As an Authenticated User, I want to be able to see my own notifications, so I can read all, clean or mark as read.|
+| US303       | Manage notifications | Product   | Tiago Yin | As an Authenticated User, I want to be able to see my own notifications, so I can read all, clean or mark as read.|
 | US304       | Update profile picture   | Product     | Francisco   | As an Authenticated User, I want to be able to change my profile picture, so that I can keep my profile updated|
 
 
@@ -262,6 +262,7 @@ Changes made to the first submission:
 2. Add new business rules (BR18 to BR22). (23/10/2025, by Tiago Oliveira)
 3. Fix BR16 (especify restriction with favorited spaces). (03/11/2025, by Tiago Oliveira)
 4. Changed some US's priorities and distribution. And created US's 304 and 600 (New). (21/11/2025  by Gustavo Lourenço)
+5. Change US303 from Gustavo to Tiago Yin.
 
 ### GROUP25122, 08/10/2025
 
