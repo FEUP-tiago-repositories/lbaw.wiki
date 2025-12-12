@@ -13,6 +13,10 @@ The _SportsHub_ system is being developed as a web-based platform that connects 
 
 * The artefacts checklist is available [here](https://docs.google.com/spreadsheets/d/1PyvkHYmJFHKkTq-uOCmAt8fXAnUEJO1hIb1nAQCwxJc/edit?gid=1088196449#gid=1088196449).
 
+## Feedback
+
+* The feedback of all components is available [here](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/wikis/feedback).
+
 ## Team
 
 * Group member 1 Gustavo Lourenço up202306578@up.pt
