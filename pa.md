@@ -78,7 +78,7 @@ SportsHub is more than just a sports directory. It allows guests and registered 
 
 | Library / Framework | Description of usage | Example Usage |
 |---------------------|---------------------|---------------|
-| Illuminate\Support\Facades\DB | Database query builder and raw SQL execution, for example, accesses the password_reset table to insert a new token and to find the line of the user table that matches the given email | recovercontroller link |
+| Illuminate\Support\Facades\DB | Database query builder and raw SQL execution, for example, accesses the password_reset table to insert a new token and to find the line of the user table that matches the given email | [RecoverController.php#L25](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/main/app/Http/Controllers/BookingController.php) |
 | Illuminate\Support\Facades\Hash | Secures password hashing on registration | registercontroller link |
 | Illuminate\Support\Facades\Log | Application logging and debugging, to find errors that may happen while creating a booking | bookingcontroller link |
 | Illuminate\Support\Facades\Auth | Handles User authentication and session, used for example on the usercontroller where we log the user in when they create an account or log them out when they delete their account | usercontroller.php |
