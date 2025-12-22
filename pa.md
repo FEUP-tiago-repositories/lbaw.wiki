@@ -157,7 +157,7 @@ Server-side validation is performed after the client sends the data, ensuring th
 ### 6. HTML & CSS Validation
 
 #### HTML Validation
-Home Page: [PDF RESULTS](artifacts/PA/HTML_Checker.pdf)
+Home Page: [PDF RESULTS](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/raw/main/artifacts/PA/HTML_Checker.pdf)
 
 ### 7. Revisions to the Project
 
