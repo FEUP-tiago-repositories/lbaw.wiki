@@ -18,7 +18,6 @@ SportsHub is more than just a sports directory. It allows guests and registered 
 
 ### 2. Usage
 
-#### 2.1. Administration Credentials
 
 ## 2.1. Administration Credentials
 
