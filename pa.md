@@ -48,7 +48,29 @@ SportsHub is more than just a sports directory. It allows guests and registered 
 **Email login (for MailTrap identity confirmation):** https://account.proton.me/mail
 ### 3. Application Help
 
-> Describe where help has been implemented, pointing to working examples.
+To improve usability and reduce user errors, several help mechanisms were implemented throughout the application. These include contextual help, informative placeholder text, and a dedicated FAQ page, providing both immediate and global assistance to users.
+## FAQ
+
+A dedicated FAQ (Frequently Asked Questions) page was created to provide centralized help for common doubts.
+This page is accessible through the footer, allowing users to quickly find answers without contacting support and from any page they are on. 
+
+![FAQ](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/raw/main/artifacts/PA/images/FAQ.png)
+
+## Placeholders
+Placeholder text is used inside input fields to guide users on what information should be entered.
+This is implemented in the Create Account page, for example, where placeholders such as example usernames or email formats indicate valid input values.
+
+By providing immediate visual guidance, placeholder text helps prevent invalid submissions and improves the overall form-filling experience, especially for first-time users.
+
+![placeholder](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/raw/main/artifacts/PA/images/placeholder.png)
+
+## Contextual Help
+
+Contextual help is provided directly within the interface, close to where the user may need guidance.
+A working example can be found in the Edit Profile page, where a button with a question mark may be used to open a small pop-up with hints. These hints clarify the expected format and purpose of each field (e.g., username, email, or birth date), helping users make correct changes without leaving the page.
+
+![contextualhelp](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/raw/main/artifacts/PA/images/contextualhelp.png)
+
 
 ### 4. Input Validation
 
