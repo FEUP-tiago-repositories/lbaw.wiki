@@ -99,7 +99,7 @@ SportsHub is more than just a sports directory. It allows guests and registered 
 | Illuminate\Database\Eloquent\Relations\HasMany | Database relationship definitions. Used on schedule controller to describe the relationship between a schedule and a booking. (booking has many schedules) | [Schedule.php](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/main/app/Models/NewReservationNotification.php) |
 | Illuminate\Notifications\Notifiable | User notification support. Used on the user model to mark user as someone who can receive notifications | [User.php](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/main/app/Models/User.php) |
 | Carbon\Carbon | Date and time manipulation library. Useful on the schedule controller, where we need to generate and determine time slots | [ScheduleController.php](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/main/app/Http/Controllers/ScheduleController.php)|
-| Symfony\Component\HttpFoundation\Response | Response is the return type declaration that ensures the admin middleware always returns a valid HTTP response object, whether it's a redirect or passing through to the next request handler. | CheckAdmin.php |
+| Symfony\Component\HttpFoundation\Response | Response is the return type declaration that ensures the admin middleware always returns a valid HTTP response object, whether it's a redirect or passing through to the next request handler. | [CheckAdmin.php](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/main/app/Http/Middleware/CheckAdmin.php) |
 
 #### 8.2 User Stories
 
