@@ -1,10 +1,15 @@
 # PA: Product and Presentation
 
-> Project vision.
+The SportsHub system is being developed as a web-based platform that connects people who want flexible sports options with sports facilities and service providers. It bridges the gap between users who want flexibility and businesses that want to optimize their underused spaces or promote their services in a wider market.
 
 ## A9: Product
 
-> Brief presentation of the product developed.
+The SportsHub platform is the result of a carefully designed information system, developed throughout stages A1 to A9. It is a web-based application built using PHP for dynamic web page generation, JavaScript to improve user interaction, and HTML/CSS for structure and presentation, with SQLite used as the backend database.
+
+SportsHub's main goal is to bridge the gap between customers who value accessibility and availability and business owners that want to promote their spaces efficiently.
+
+SportsHub is more than just a sports directory. It allows guests and registered customers to easily browse and book available sports activities, facilities, and services. Additionally, the platform provides filtering and search functionalities, while registered users can manage their profiles and leave reviews. The business owners may also add or edit their spaces.
+
 
 ### 1. Installation
 
@@ -15,19 +20,32 @@
 
 #### 2.1. Administration Credentials
 
-> Administration URL: \<URL\>
+## 2.1. Administration Credentials
 
-| Username | Password |
-|----------|----------|
-| admin | password |
+| Type  | Email                  | Password  |
+|-------|------------------------|-----------|
+| Admin | admin1@example.com     | admin123  |
 
-#### 2.2. User Credentials
+**Administration URL:** http://127.0.0.1:8000/admin/login
 
-| Type | Username | Password |
-|------|----------|----------|
-| basic account | user 1 | password |
-| news editor | user 1 | password |
+## 2.2. User Credentials
 
+| Type           | Email                              | Password     |
+|----------------|-----------------------------------|--------------|
+| Customer       | nibh.quisque.nonummy@hotmail.edu  | NXV25EBT2MC  |
+| Business Owner | dolor.nulla@protonmail.couk       | PDF81OMZ4CZ  |
+| Banned user    | dolor.nulla@protonmail.couk       | PDF81OMZ4CZ  |
+
+## 2.3. Mail Trap, Email, Facebook and Google Credentials
+
+| Platform | Email                          | Password        |
+|----------|--------------------------------|-----------------|
+| MailTrap | sportshub1@proton.me          | Sportshub#2025  |
+| Email    | sportshub1@proton.me          | Sportshub#2025  |
+| Google   | lbaw25122@tiagoanoliveira.pt  | sportshub       |
+| Facebook | lbaw25122@tiagoanoliveira.pt  | sportshub       |
+
+**Email login (for MailTrap identity confirmation):** https://account.proton.me/mail
 ### 3. Application Help
 
 > Describe where help has been implemented, pointing to working examples.
