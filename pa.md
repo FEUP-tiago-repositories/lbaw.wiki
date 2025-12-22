@@ -52,7 +52,100 @@ SportsHub is more than just a sports directory. It allows guests and registered 
 
 ### 4. Input Validation
 
-> Describe how input data was validated, and provide examples to scenarios using both client-side and server-side validation.
+The input validation is the process of verifying whether the data entered by the user meets the expected requirements before being processed by the system.  
+Client-side validation is performed before data is sent to the server. Its main purpose is to provide immediate feedback to the user and reduce unnecessary requests to the server. Using the example implementation below, which was done in the RegisterController, to validate if all fields comply with the rule defined for each of them. If they do not comply with the rule, the action is not allowed and returns an error message.
+
+```
+                   {{-- First Name --}}
+                   <div>
+                       <label class="block font-medium text-gray-700 mb-1">First Name <span class="text-red-500">*</span></label>
+                       <input type="text" name="first_name"
+                              value="{{ old('first_name') }}"
+                              required minlength="2" maxlength="15"
+                              pattern="[A-Za-z]+"
+                              title="First name can only contain letters."
+                              class="w-full border-gray-300 rounded-xl px-4 py-2 shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                              placeholder="John">
+                   </div>
+
+
+                   {{-- Surname --}}
+                   <div>
+                       <label class="block font-medium text-gray-700 mb-1">Surname <span class="text-red-500">*</span></label>
+                       <input type="text" name="surname"
+                              value="{{ old('surname') }}"
+                              required minlength="2" maxlength="15"
+                              pattern="[A-Za-z]+"
+                              title="Surname can only contain letters."
+                              class="w-full border-gray-300 rounded-xl px-4 py-2 shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                              placeholder="Doe">
+                   </div>
+
+
+                   {{-- Username --}}
+                   <div>
+                       <label class="block font-medium text-gray-700 mb-1">Username <span class="text-red-500">*</span></label>
+                       <input type="text" name="user_name"
+                              value="{{ old('user_name') }}"
+                              required minlength="3" maxlength="20"
+                              pattern="[A-Za-z0-9_]+"
+                              title="Username can only contain letters, numbers, and underscores."
+                              class="w-full border-gray-300 rounded-xl px-4 py-2 shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                              placeholder="User123">
+                   </div>
+```
+
+Server-side validation is performed after the client sends the data, ensuring that only valid and secure data is processed and stored in the database. This validation is essential because client-side validation can be bypassed. Here is an example in the store method where the received data is validated using the $request->validate() method, which defines various validation rules. If any data does not comply with these rules, the request is automatically rejected, and the user receives an error message, preventing invalid data from being stored in the database.
+
+```
+   public function store(Request $request)
+   {
+       $request->validate([
+           'first_name' => ['required|string|max:250'],
+           'surname' => ['required|string|max:250'],
+           'user_name' => ['required', 'string', 'max:255'],
+           'email' => ['required', 'email', 'unique:user,email'],
+           'phone_no' => ['required', 'string'],
+           'birth_date' => ['required', 'date'],
+           'password' => ['required', 'string', 'min:6'],
+           'profile_pic_url' => ['nullable', 'image', 'max:2048'],
+           'account_type' => ['required', 'in:customer,business'],
+       ]);
+
+
+       $profileImagePath = null;
+
+
+       if ($request->hasFile('profile_pic_url')) {
+           $profileImagePath = $request->file('profile_pic_url')->store(
+               'images/uploads/profiles',
+               'public'
+           );
+       }
+
+
+       $user = User::create([
+           'first_name' => $request->first_name,
+           'surname' => $request->surname,
+           'user_name' => $request->user_name,
+           'email' => $request->email,
+           'phone_no' => $request->phone_no,
+           'birth_date' => $request->birth_date,
+           'password' => Hash::make($request->password),
+           'profile_pic_url' => $profileImagePath,
+           'is_banned' => false,
+           'is_deleted' => false,
+       ]);
+
+
+       Auth::login($user);
+
+
+       return redirect()->route('users.show', $user->id)
+           ->with('success', 'Conta criada com sucesso!');
+   }
+
+```
 
 ### 5. Check Accessibility and Usability
 
@@ -63,10 +156,8 @@ SportsHub is more than just a sports directory. It allows guests and registered 
 
 ### 6. HTML & CSS Validation
 
-> Provide HTML and CSS validation results for the central page of your product (e.g., auction page, event page, product page). Use the following tools and upload the reports as PDFs to the group’s repository and link them here.
->
-> HTML: https://validator.w3.org/nu/\
-> CSS: https://jigsaw.w3.org/css-validator/
+#### HTML Validation
+Home Page: [PDF RESULTS](artifacts/PA/HTML_Checker.pdf)
 
 ### 7. Revisions to the Project
 
