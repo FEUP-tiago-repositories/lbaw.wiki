@@ -169,11 +169,9 @@ Server-side validation is performed after the client sends the data, ensuring th
 ```
 
 ### 5. Check Accessibility and Usability
-
-> Provide the results of accessibility and usability tests using the following checklists. Include the results as PDF files in the group's repository. Add individual links to those files here.
->
-> Accessibility: https://ux.sapo.pt/checklists/acessibilidade/\
-> Usability: https://ux.sapo.pt/checklists/usabilidade/
+We obtained the following result when we checked the  Accessibility and Usability:
+Accessibility: https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/main/artifacts/PA/Checklist_de_Acessibilidade_-_SAPO_UX.pdf?ref_type=heads
+Usability: https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/main/artifacts/PA/Checklist_de_Usabilidade.pdf?ref_type=heads
 
 ### 6. HTML & CSS Validation
 
@@ -185,7 +183,12 @@ Since we are using the Tailwind framework, and all CSS that comes from it is aut
 
 ### 7. Revisions to the Project
 
-> List significant revisions made since the initial project specification, highlighting key improvements and fixes.
+The following revisions were made to the database:
+
+- Adding first name and surname attributes to user table
+- Adding types of ratings to comments
+- Adding password_resets table for resetting the password
+- Adding ban_appeal table for appealing a ban made by an admin
 
 ### 8. Implementation Details
 
