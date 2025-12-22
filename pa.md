@@ -159,6 +159,9 @@ Server-side validation is performed after the client sends the data, ensuring th
 #### HTML Validation
 Home Page: [PDF RESULTS](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/raw/main/artifacts/PA/HTML_Checker.pdf)
 
+#### CSS Validation
+Since we are using the Tailwind framework, and all CSS that comes from it is automatically valid, we found no need for the CSS validation.
+
 ### 7. Revisions to the Project
 
 > List significant revisions made since the initial project specification, highlighting key improvements and fixes.
