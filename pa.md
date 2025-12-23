@@ -171,8 +171,11 @@ Server-side validation is performed after the client sends the data, ensuring th
 ```
 
 ### 5. Check Accessibility and Usability
-We obtained the following result when we checked the  Accessibility and Usability:
+
+We obtained the following result when we checked the Accessibility and Usability:
+
 Accessibility: https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/main/artifacts/PA/Checklist_de_Acessibilidade_-_SAPO_UX.pdf?ref_type=heads
+
 Usability: https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/main/artifacts/PA/Checklist_de_Usabilidade.pdf?ref_type=heads
 
 ### 6. HTML & CSS Validation
