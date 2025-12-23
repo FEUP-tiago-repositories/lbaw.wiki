@@ -15,6 +15,7 @@ SportsHub is more than just a sports directory. It allows guests and registered 
 
 ``
 docker run -d --name lbaw25122 -p 8001:80 gitlab.up.pt:5050/lbaw/lbaw2526/lbaw25122 
+
 docker exec -it lbaw25122 bash 
 ``
 
