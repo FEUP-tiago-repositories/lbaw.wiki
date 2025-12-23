@@ -224,7 +224,15 @@ The following revisions were made to the database:
 | Carbon\Carbon | Date and time manipulation library. Useful on the schedule controller, where we need to generate and determine time slots | [ScheduleController.php](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/main/app/Http/Controllers/ScheduleController.php)|
 | Symfony\Component\HttpFoundation\Response | Response is the return type declaration that ensures the admin middleware always returns a valid HTTP response object, whether it's a redirect or passing through to the next request handler. | [CheckAdmin.php](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/main/app/Http/Middleware/CheckAdmin.php) |
 
-#### 8.2 User Stories
+#### 8.2 User Stories and Modules
+
+| Module | Specification |
+| ------ | ------ |
+| **M01**: Home Page and Static Pages | Web resources associated with home page and static pages with static content. Pages as Home Page, About Us, FAQ, Terms of Service, Contact Us are associated with this module. |
+| **M02**: Authentication and Users Profiles | Web resources associated with authentication and user profiles management. Pages as Sign-in and Sign-up Page, Logout, Edit Profile, User profile are associated with this module. |
+| **M03**: Sports Space Library | Web resources associated with creating, editing or viewing sports spaces details, searching/filtering and recommended spaces catalog and favorited spaces. |
+| **M04**: Bookings and Reviews | Web resources associated with bookings and reviews. Which include making, seeing and managing own reservations. |
+| **M05**: Administration Pages | Web resources associated with administration pages, as admin dashboard and managing users, sports spaces and reviews. |
 
 
 | US Identifier | Name | Module | Priority | Team Members | State |
