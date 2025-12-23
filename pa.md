@@ -35,7 +35,7 @@ docker exec -it lbaw25122 bash
 |----------------|-----------------------------------|--------------|
 | Customer       | nibh.quisque.nonummy@hotmail.edu  | NXV25EBT2MC  |
 | Business Owner | dolor.nulla@protonmail.couk       | PDF81OMZ4CZ  |
-| Banned user    | `ullamcorper@aol.org`       | HIC92UVB1RM |
+| Banned user    | ullamcorper@aol.org       | HIC92UVB1RM |
 
 ## 2.3. Mail Trap, Email, Facebook and Google Credentials
 
