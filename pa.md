@@ -13,8 +13,8 @@ SportsHub is more than just a sports directory. It allows guests and registered 
 
 ### 1. Installation
 
-> Link to the release with the final version of the source code in the group's Git repository.\
-> Include the full Docker command to start the image available at the group's GitLab Container Registry using the production database.
+docker run -d --name lbaw25122 -p 8001:80 gitlab.up.pt:5050/lbaw/lbaw2526/lbaw25122 
+docker exec -it lbaw25122 bash 
 
 ### 2. Usage
 
@@ -33,7 +33,7 @@ SportsHub is more than just a sports directory. It allows guests and registered 
 |----------------|-----------------------------------|--------------|
 | Customer       | nibh.quisque.nonummy@hotmail.edu  | NXV25EBT2MC  |
 | Business Owner | dolor.nulla@protonmail.couk       | PDF81OMZ4CZ  |
-| Banned user    | dolor.nulla@protonmail.couk       | PDF81OMZ4CZ  |
+| Banned user    | `ullamcorper@aol.org`       | HIC92UVB1RM |
 
 ## 2.3. Mail Trap, Email, Facebook and Google Credentials
 
@@ -221,9 +221,6 @@ The following revisions were made to the database:
 
 #### 8.2 User Stories
 
-> This subsection should include all high and medium priority user stories, sorted by order of implementation. Implementation should be sequential according to the order identified below.
->
-> If there are new user stories, also include them in this table. The owner of the user story should have the name in **bold**. This table should be updated when a user story is completed and another one started.
 
 | US Identifier | Name | Module | Priority | Team Members | State |
 |---------------|------|--------|----------|--------------|-------|
