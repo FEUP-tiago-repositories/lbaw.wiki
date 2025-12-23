@@ -6,15 +6,16 @@ The SportsHub system is being developed as a web-based platform that connects pe
 
 The SportsHub platform is the result of a carefully designed information system, developed throughout stages A1 to A9. It is a web-based application built using PHP for dynamic web page generation, JavaScript to improve user interaction, and HTML/CSS for structure and presentation, with SQLite used as the backend database.
 
-SportsHub's main goal is to bridge the gap between customers who value accessibility and availability and business owners that want to promote their spaces efficiently.
+SportsHub's main goal is to bridge the gap between customers who value accessibility and availability and business owners who want to promote their spaces efficiently.
 
-SportsHub is more than just a sports directory. It allows guests and registered customers to easily browse and book available sports activities, facilities, and services. Additionally, the platform provides filtering and search functionalities, while registered users can manage their profiles and leave reviews. The business owners may also add or edit their spaces.
+SportsHub is more than just a sports directory. It allows guests and registered customers to easily browse and book available sports activities, facilities, and services. Additionally, the platform offers filtering and search functionalities, allowing registered users to manage their profiles and leave reviews. The business owners may also add or edit their spaces.
 
 
 ### 1. Installation
 
-``
+```
 docker run -d --name lbaw25122 -p 8001:80 gitlab.up.pt:5050/lbaw/lbaw2526/lbaw25122 
+
 docker exec -it lbaw25122 bash 
 ``
 
