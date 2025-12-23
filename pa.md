@@ -277,9 +277,7 @@ The following revisions were made to the database:
 
 ### 1. Product presentation
 
-> Brief presentation of the product and its main features (2 paragraphs max).
->
-> Groups are expected to present the product using the delivered version. No presentation slides are required.
+The SportsHub system is being developed as a web-based platform that connects people who want flexible sports options with sports facilities and service providers. It bridges the gap between users who want flexibility and businesses that want to optimize their underused spaces or promote their services in a wider market.
 
 ### 2. Video presentation
 
@@ -288,18 +286,14 @@ The following revisions were made to the database:
 > * Upload the lbawYYgg.mp4 file to Moodle.
 > * The video must not exceed 2 minutes.
 
----
-
 ## Revision history
 
 Changes made to the first submission:
 
-1. Item 1
-2. ..
+(Nothing)
 
----
 
-###GROUP25122, 22/12/2025
+### GROUP25122, 22/12/2025
 * Group member 1 Gustavo Lourenço up202306578@up.pt
 * Group member 2 Tiago Oliveira, up202007448@up.pt
 * Group member 3 Tiago Yin, up202306438@up.pt
