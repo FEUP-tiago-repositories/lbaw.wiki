@@ -27,7 +27,7 @@ This artifact contains the specification of the actors and their user stories, s
 For _SportsHub_ website, the actors are represented in Figure 1 and described in Table 1.
 
 <div align="center">
-  <img src="./uploads/a2_diagram.png" alt="Actors Diagram" width="70%">
+  ![a2_diagram](uploads/6982e9205f0c3875218cdb17582d110f/a2_diagram.png){width=80% height=462}
   <p align="center">Figure 1: SportsHub actors</p>
 </div>
 
