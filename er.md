@@ -41,6 +41,7 @@ For _SportsHub_ website, the actors are represented in Figure 1 and described in
 | Administrator     | Manages the overall systems and ensures a smooth experience                                                         |
 | Payment Provider  | Allows to make payments through external providers                                                                  |
 | OpenStreetMap API | External API responsible for the system's map service (OpenStreetMap)                                               |
+| OAuth API | External API responsible for Google and Facebook authentication                                               |
 
 <div align="center">
   <p>Table 1: SportsHub actors description.</p>
@@ -263,6 +264,7 @@ Changes made to the first submission:
 3. Fix BR16 (especify restriction with favorited spaces). (03/11/2025, by Tiago Oliveira)
 4. Changed some US's priorities and distribution. And created US's 304 and 600 (New). (21/11/2025  by Gustavo Lourenço)
 5. Change US303 from Gustavo to Tiago Yin and 407 from Francisco to Gustavo. (12/12/2025 by Tiago Oliveira)
+6. Changed the Actors section to now use OAuth API actor and fixed TR11 from Compatibility to Responsivity. (31/12/2025, by Gustavo Lourenço)
 
 ### GROUP25122, 08/10/2025
 
