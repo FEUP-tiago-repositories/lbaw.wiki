@@ -285,7 +285,7 @@ The following revisions were made to the database:
 
 ## A10: Presentation
 
-> This artifact corresponds to the presentation of the product.
+This artifact contains a brief text and video presentation associated with the final product.
 
 ### 1. Product presentation
 
