@@ -4,10 +4,10 @@ The _SportsHub_ system is being developed as a web-based platform that connects 
 
 ## Project Components
 
-* [ER: Requirements Specification](/er)
-* [EBD: Database Specification](/ebd)
-* [EAP: Architecture Specification and Prototype](/eap)
-* [PA: Product and Presentation](/pa)
+* [ER: Requirements Specification](https://github.com/FEUP-tiago-repositories/lbaw/wiki/er)
+* [EBD: Database Specification](https://github.com/FEUP-tiago-repositories/lbaw/wiki/ebd)
+* [EAP: Architecture Specification and Prototype](https://github.com/FEUP-tiago-repositories/lbaw/wiki/eap)
+* [PA: Product and Presentation](https://github.com/FEUP-tiago-repositories/lbaw/wiki/pa)
 
 ## Artefacts Checklist
 
