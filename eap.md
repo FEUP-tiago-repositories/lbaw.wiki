@@ -30,7 +30,8 @@ This document aims to describe the architecture of our web application, detailin
 
 OpenAPI specification in YAML format to describe the vertical prototype's web resources.
 
-Link to the a7_openapi.yaml file in the group's repository: https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/blob/develop/a7_openapi.yaml
+Link to the a7_openapi.yaml file in the group's repository: https://github.com/FEUP-tiago-repositories/lbaw/blob/main/a7_openapi.yaml
+
 
 ```yaml
 openapi: 3.0.0
@@ -46,7 +47,7 @@ servers:
 
 externalDocs:
   description: "SportsHub Wiki"
-  url: https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/wikis/home
+  url: https://github.com/FEUP-tiago-repositories/lbaw/wiki
 
 tags:
   - name: "M01: Home Page and Static Pages"
@@ -1624,16 +1625,6 @@ paths:
 | R508: Ban User Action | POST /admin/users/{id}/ban |
 | R509: Unban User Action | POST /admin/users/{id}/unban |
 
-### 2. Prototype
-The prototype Docker image is available at GitLab's Container Registry and can be run with:
-
-docker run --rm -d --name lbaw25122 -p 8001:80 \
-
-gitlab.up.pt:5050/lbaw/lbaw25122 
-
-The application will be available at http://localhost:8001
-
----
 
 ### Credentials
 
@@ -1649,7 +1640,7 @@ Email: dolor.nulla@protonmail.couk
 
 Password: PDF81OMZ4CZ
 
-The submitted version of the code is available at https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122
+The submitted version of the code is available at https://github.com/FEUP-tiago-repositories/lbaw
 
 ## Revision history
 
