@@ -9,14 +9,6 @@ The _SportsHub_ system is being developed as a web-based platform that connects 
 * [EAP: Architecture Specification and Prototype](https://github.com/FEUP-tiago-repositories/lbaw/wiki/eap)
 * [PA: Product and Presentation](https://github.com/FEUP-tiago-repositories/lbaw/wiki/pa)
 
-## Artefacts Checklist
-
-* The artefacts checklist is available [here](https://docs.google.com/spreadsheets/d/1PyvkHYmJFHKkTq-uOCmAt8fXAnUEJO1hIb1nAQCwxJc/edit?gid=1088196449#gid=1088196449).
-
-## Feedback
-
-* The feedback of all components is available [here](https://gitlab.up.pt/lbaw/lbaw2526/lbaw25122/-/wikis/feedback).
-
 ## Team
 
 * Group member 1 Gustavo Lourenço up202306578@up.pt
@@ -26,4 +18,4 @@ The _SportsHub_ system is being developed as a web-based platform that connects 
 
 ---
 
-GROUP25122, 26-09-2025
+FEUP / LBAW, GROUP25122, 26-09-2025
